@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Pin the Alpine release series; apk resolves security updates in its repositories.
-FROM alpine:3.24.4
+FROM alpine:3.25.1
 
 LABEL org.opencontainers.image.title="Alpine + Nix" \
       org.opencontainers.image.description="Alpine Linux with the distro-packaged Nix package manager" \
